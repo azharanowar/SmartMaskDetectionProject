@@ -1,0 +1,5 @@
+class,weight
+proper_mask,3.3070591959480846
+no_mask,2.0707631318136768
+incorrect_mask,0.311358149792865
+non_mask_covering,337.0
