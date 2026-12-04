@@ -1,5 +1,5 @@
 class,count
-incorrect_mask,33553
-no_mask,5045
-proper_mask,3159
-non_mask_covering,31
+proper_mask,3957
+no_mask,5367
+incorrect_mask,7717
+non_mask_covering,1901
