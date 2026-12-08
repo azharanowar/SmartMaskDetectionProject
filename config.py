@@ -16,7 +16,7 @@ for _stream in (sys.stdout, sys.stderr):
 
 # ─── Base Paths ───────────────────────────────────────────────────────────────
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-MODEL_DIR = os.path.join(BASE_DIR, "models")
+MODEL_DIR = os.path.join(BASE_DIR, "model")
 DATASET_DIR = os.path.join(BASE_DIR, "dataset")
 TRAIN_DIR = os.path.join(DATASET_DIR, "train")
 VAL_DIR = os.path.join(DATASET_DIR, "val")
